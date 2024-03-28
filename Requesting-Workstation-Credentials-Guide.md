@@ -1,5 +1,7 @@
 Access to the workstations requires having workstation credentials. To request credentials, send an email to ndf-ti@usp.br with the following information:
 
+### Workstations
+
 ```
 - Full name:
 - Alternative contact email (personal is acceptable):
